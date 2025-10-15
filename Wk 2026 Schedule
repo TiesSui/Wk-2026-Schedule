@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <title>WK 2026 Overzicht & Schema</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 2rem;
+      background-color: #f4f4f4;
+      color: #333;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+    h1 {
+      color: #005a32;
+    }
+    section {
+      background: white;
+      padding: 1rem;
+      border-radius: 8px;
+      margin-bottom: 1.5rem;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 0.5rem;
+    }
+    th, td {
+      border: 1px solid #bbb;
+      padding: 0.5rem;
+      text-align: left;
+    }
+    th {
+      background: #e0e0e0;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>FIFA WK 2026 — Overzicht & Wedstrijdschema</h1>
+    <p>Datum: <strong>11 juni – 19 juli 2026</strong></p>
+    <p>Gastlanden: <strong>USA, Canada, Mexico</strong></p>
+  </header>
+
+  <section>
+    <h2>Toernooi-opzet</h2>
+    <ul>
+      <li>48 teams verdeeld over 12 groepen van 4.</li>
+      <li>Iedereen speelt 3 groepswedstrijden (ieder team tegen elk team in de groep).</li>
+      <li>De top 2 teams van elke groep én de 8 beste nummer‑3’s gaan door naar de knock‑outfase. :contentReference[oaicite:0]{index=0}</li>
+      <li>In totaal worden 104 wedstrijden gespeeld. :contentReference[oaicite:1]{index=1}</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Voorbeeld Groepsschema (Groep A)</h2>
+    <p>Onderstaande wedstrijden voor Groep A zijn een voorbeeld op basis van publiek beschikbare schema’s. :contentReference[oaicite:2]{index=2}</p>
+    <table>
+      <tr><th>Datum</th><th>Wat & tegen wie</th><th>Locatie / Stadion</th></tr>
+      <tr>
+        <td>11 juni 2026</td>
+        <td>Mexico vs A2</td>
+        <td>Estadio Azteca, Mexico City</td>
+      </tr>
+      <tr>
+        <td>11 juni 2026</td>
+        <td>A3 vs A4</td>
+        <td>Estadio Akron, Zapopan</td>
+      </tr>
+      <tr>
+        <td>18 juni 2026</td>
+        <td>A4 vs A2</td>
+        <td>Mercedes‑Benz Stadium, Atlanta</td>
+      </tr>
+      <tr>
+        <td>18 juni 2026</td>
+        <td>Mexico vs A3</td>
+        <td>Estadio Akron, Zapopan</td>
+      </tr>
+      <tr>
+        <td>24 juni 2026</td>
+        <td>A4 vs Mexico</td>
+        <td>Estadio Azteca, Mexico City</td>
+      </tr>
+      <tr>
+        <td>24 juni 2026</td>
+        <td>A2 vs A3</td>
+        <td>Estadio BBVA, Guadalupe</td>
+      </tr>
+    </table>
+  </section>
+
+  <section>
+    <h2>Volledig Wedstrijdschema (overzicht)</h2>
+    <p>Voor alle 104 wedstrijden inclusief groepsfase en knock‑out met datums, locaties etc. kun je kijken naar de officiële schema’s zoals op de website van 2026 World Cup. :contentReference[oaicite:3]{index=3}</p>
+    <ul>
+      <li>Groepsfase: 11 – 27 juni 2026 :contentReference[oaicite:4]{index=4}</li>
+      <li>Knock-outfase: 28 juni – 19 juli 2026 :contentReference[oaicite:5]{index=5}</li>
+      <li>Finale: 19 juli 2026, MetLife Stadium :contentReference[oaicite:6]{index=6}</li>
+    </ul>
+  </section>
+</body>
+</html>
